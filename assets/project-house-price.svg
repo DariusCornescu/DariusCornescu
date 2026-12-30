@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="47" viewBox="0 0 108 47" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" role="img">
+  <title>House Price Prediction</title>
+  <style>text { font-weight: 600 }</style>
+  <defs>
+      <linearGradient id="label-house-price" x1="0" y1="0.42" x2="1" y2="0.58">
+        <stop offset="0" stop-color="#484848"/>
+        <stop offset="0.5" stop-color="#383838"/>
+        <stop offset="1" stop-color="#2b2b2b"/>
+      </linearGradient>
+    </defs>
+    <rect width="108" height="47" rx="6" fill="url(#label-house-price)"/>
+    <g text-anchor="middle"><text x="54" y="20" font-size="14" fill="#f5f5f5" font-weight="400">House Price</text><text x="54" y="37" font-size="14" fill="#f5f5f5" font-weight="400">Prediction</text></g>
+</svg>
